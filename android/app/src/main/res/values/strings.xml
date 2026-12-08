@@ -1,0 +1,8 @@
+<resources>
+    <string name="streak_widget_name">Coded streak</string>
+    <string name="streak_widget_description">Your streak and current flame. Tap to log a solve.</string>
+    <string name="streak_widget_brand">CODED</string>
+    <string name="streak_widget_replay">Replay</string>
+    <string name="streak_widget_initial_title">0 day streak</string>
+    <string name="streak_widget_initial_subtitle">Log your first solve</string>
+</resources>
